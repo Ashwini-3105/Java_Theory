@@ -1,0 +1,40 @@
+package Com.Sample;
+
+
+//Parent class
+class Animal {
+ void eat() {
+     System.out.println("Animal is eating.");
+ }
+}
+
+//Child class 1 inheriting from Animal
+class Dog extends Animal {
+ void bark() {
+     System.out.println("Dog is barking.");
+ }
+}
+
+//Child class 2 inheriting from Animal
+class Cat extends Animal {
+ void meow() {
+     System.out.println("Cat is meowing.");
+ }
+}
+
+//Main class to demonstrate hierarchical inheritance
+public class HirachyInhe{
+ public static void main(String[] args) {
+     // Create an object of Dog
+     Dog myDog = new Dog();
+     myDog.eat();  // Inherited from Animal
+     myDog.bark(); // Defined in Dog
+
+     System.out.println(); // For better readability
+
+     // Create an object of Cat
+     Cat myCat = new Cat();
+     myCat.eat();  // Inherited from Animal
+     myCat.meow(); // Defined in Cat
+ }
+}
